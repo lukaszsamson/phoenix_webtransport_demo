@@ -9,7 +9,7 @@ Now you can visit [`localhost:4000`](http://localhost:4000) from your browser.
 
 ## WebTransport demo setup
 
-This app is wired to a local Phoenix path dependency at `/Users/lukaszsamson/phoenix` and a local Cowboy clone path dependency at `/Users/lukaszsamson/cowboy_webtransport`, compiled with `COWBOY_QUICER=1 gmake`.
+This app is wired to `lukaszsamson/phoenix` branch `webtransport-implementation` and `lukaszsamson/cowboy` branch `ls-close-crash-fix`, with Cowboy compiled using `COWBOY_QUICER=1 gmake`.
 
 1. Generate a WebTransport-compatible local TLS cert (ECDSA P-256, <14 day validity):
    - `openssl req -x509 -newkey ec -pkeyopt ec_paramgen_curve:P-256 -nodes -sha256 -days 13 -keyout priv/cert/selfsigned_key.pem -out priv/cert/selfsigned.pem -subj '/CN=localhost' -addext 'subjectAltName=DNS:localhost,IP:127.0.0.1'`

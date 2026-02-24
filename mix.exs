@@ -40,7 +40,10 @@ defmodule WebtransportDemo.MixProject do
   # Type `mix help deps` for examples and options.
   defp deps do
     [
-      {:phoenix, path: "/Users/lukaszsamson/phoenix", override: true},
+      {:phoenix,
+       git: "https://github.com/lukaszsamson/phoenix.git",
+       branch: "webtransport-implementation",
+       override: true},
       {:phoenix_html, "~> 4.1"},
       {:phoenix_live_reload, "~> 1.2", only: :dev},
       {:phoenix_live_view, "~> 1.1.0"},
@@ -48,7 +51,8 @@ defmodule WebtransportDemo.MixProject do
       {:phoenix_live_dashboard, "~> 0.8.3"},
       {:plug_cowboy, "~> 2.7"},
       {:cowboy,
-       path: "/Users/lukaszsamson/cowboy_webtransport",
+       git: "https://github.com/lukaszsamson/cowboy.git",
+       branch: "ls-close-crash-fix",
        override: true,
        compile: "QUICER_DOWNLOAD_FROM_RELEASE=1 COWBOY_QUICER=1 gmake"},
       {:quicer, git: "https://github.com/emqx/quic.git", branch: "main", override: true},
